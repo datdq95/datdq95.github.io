@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>Game architecture mark</title>
+  <rect x=".75" y=".75" width="46.5" height="46.5" rx="10" fill="#1a2534" stroke="#40516d" stroke-width="1.5"/>
+  <path fill="#80a9ff" d="m10 16 14-7 14 7-14 7z"/>
+  <path fill="#356de1" d="m10 16 14 7v5l-14-7z"/>
+  <path fill="#80a9ff" fill-opacity=".7" d="m24 23 14-7v5l-14 7z"/>
+  <path fill="#356de1" d="m10 25 14 7 14-7v5l-14 7-14-7z"/>
+  <path fill="#80a9ff" fill-opacity=".7" d="m24 32 14-7v5l-14 7z"/>
+</svg>
